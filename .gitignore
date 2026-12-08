@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Local config (holds the shared secret) — never commit this.
+config.json
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini

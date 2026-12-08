@@ -1,0 +1,12 @@
+{
+  "client_name": "lan-kvm-client",
+  "edge": "right",
+  "edge_threshold_px": 3,
+  "remote_host": "192.168.1.100",
+  "remote_port": 24800,
+  "sensitivity": 1.0,
+  "server_host": "0.0.0.0",
+  "server_port": 24800,
+  "switch_cooldown_seconds": 0.6,
+  "token": "change-me-to-a-long-random-secret"
+}
